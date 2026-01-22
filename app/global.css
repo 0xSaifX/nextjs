@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  font-family: var(--font-geist-sans), sans-serif;
+}
+a {
+  text-decoration: none;
+}
